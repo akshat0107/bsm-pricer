@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+numpy
+scipy
+pydantic
+python-dateutil
+pytest
+httpx
